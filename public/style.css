@@ -1,0 +1,121 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Navigation bar */
+header {
+    background-color: #142b4a;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Welcome and search section */
+.welcome {
+    background-color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.welcome h2 {
+    color: #142b4a;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.welcome p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.search-area {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-area input {
+    padding: 13px;
+    width: 240px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.search-area button {
+    background-color: #1c65a6;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.search-area button:hover {
+    background-color: #144b7d;
+}
+
+/* Job listings section */
+.jobs-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.jobs-section h2 {
+    color: #142b4a;
+}
+
+#jobListings {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.job-card {
+    background-color: white;
+    padding: 22px;
+    border: 1px solid #e1e5eb;
+    border-radius: 8px;
+}
+
+.job-card h3 {
+    color: #142b4a;
+}
+
+.job-card p {
+    color: #666;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #142b4a;
+    color: white;
+    margin-top: 50px;
+}

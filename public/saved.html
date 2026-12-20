@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect | Saved Jobs</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="saved.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>CareerConnect</h1>
+
+        <nav>
+            <a href="Customers.html">Home</a>
+            <a href="saved.html">Saved Jobs</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <main class="jobs-section">
+
+        <h2>Your Saved Jobs</h2>
+
+        <p id="savedMessage">Loading your saved jobs...</p>
+
+        <h3>Saved Job Overview</h3>
+
+        <div class="chart-container">
+            <canvas id="jobsChart"></canvas>
+        </div>
+
+        <div id="savedJobListings"></div>
+
+    </main>
+
+    <footer>
+        <p>CareerConnect | Connecting students with career opportunities.</p>
+    </footer>
+
+</body>
+</html>
+
